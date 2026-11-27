@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <title>Trina Roy | Professional Portfolio</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
 <header class="header">
     <nav class="navbar">
-        <a href="#home" class="logo">Trina Roy</a>
+        <a class="logo" href="#home">Trina Roy</a>
 
         <ul class="nav-links">
             <li>
@@ -36,7 +36,7 @@
         </ul>
     </nav>
 </header>
-<section id="home" class="hero">
+<section class="hero" id="home">
     <div class="hero-content">
 
         <p class="eyebrow">
@@ -58,18 +58,18 @@
         </p>
 
         <div class="hero-buttons">
-            <a href="#projects" class="btn primary-btn">
+            <a class="btn primary-btn" href="#projects">
                 View My Projects
             </a>
 
-            <a href="#contact" class="btn secondary-btn">
+            <a class="btn secondary-btn" href="#contact">
                 Contact Me
             </a>
         </div>
 
     </div>
 </section>
-<section id="about" class="section">
+<section class="section" id="about">
     <div class="container">
         <p class="section-label">ABOUT ME</p>
         <h2 class="section-title">A little about me</h2>
@@ -101,7 +101,7 @@
                 <ul>
                     <li>Organisation & Administration</li>
                     <li>Communication & Collaboration</li>
-                    <li>Problem Solving</li>
+                    <li>Problem-Solving</li>
                     <li>Creativity & Adaptability</li>
                     <li>Technology & Digital Skills</li>
                     <li>Continuous Learning</li>
@@ -111,7 +111,7 @@
     </div>
 </section>
 <!-- Experience Section -->
-<section id="experience" class="section">
+<section class="section" id="experience">
     <div class="container">
 
         <p class="section-label">MY EXPERIENCE</p>
@@ -284,7 +284,7 @@
     </div>
 </section>
 
-<section id="volunteer" class="section">
+<section class="section" id="volunteer">
     <div class="container">
 
         <p class="section-label">VOLUNTEERING</p>
@@ -382,7 +382,7 @@
 </section>
 
 <!-- Skills Section -->
-<section id="skills" class="section">
+<section class="section" id="skills">
     <div class="container">
         <p class="section-label">MY SKILLS</p>
         <h2 class="section-title">Skills & Expertise</h2>
@@ -451,7 +451,7 @@
                 <ul>
                     <li>Organisation</li>
                     <li>Communication</li>
-                    <li>Problem Solving</li>
+                    <li>Problem-Solving</li>
                     <li>Teamwork</li>
                     <li>Adaptability</li>
                     <li>Time Management</li>
@@ -461,7 +461,7 @@
     </div>
 </section>
 <!-- Projects Section -->
-<section id="projects" class="section">
+<section class="section" id="projects">
     <div class="container">
 
         <p class="section-label">MY PROJECTS</p>
@@ -503,7 +503,7 @@
                     </div>
 
                     <div class="project-links">
-                        <a href="#" class="project-btn">View Project</a>
+                        <a class="project-btn" href="#">View Project</a>
                     </div>
                 </div>
             </div>
@@ -533,7 +533,7 @@
                     </div>
 
                     <div class="project-links">
-                        <a href="#" class="project-btn">View Project</a>
+                        <a class="project-btn" href="#">View Project</a>
                     </div>
                 </div>
             </div>
@@ -564,7 +564,7 @@
                     </div>
 
                     <div class="project-links">
-                        <a href="#" class="project-btn">View Project</a>
+                        <a class="project-btn" href="#">View Project</a>
                     </div>
                 </div>
             </div>
@@ -594,7 +594,7 @@
                     </div>
 
                     <div class="project-links">
-                        <a href="#" class="project-btn">View Project</a>
+                        <a class="project-btn" href="#">View Project</a>
                     </div>
                 </div>
             </div>
@@ -625,7 +625,7 @@
                     </div>
 
                     <div class="project-links">
-                        <a href="#" class="project-btn">View Project</a>
+                        <a class="project-btn" href="#">View Project</a>
                     </div>
                 </div>
             </div>
@@ -635,7 +635,7 @@
 </section>
 
 <!-- Contact Section -->
-<section id="contact" class="section">
+<section class="section" id="contact">
     <div class="container">
 
         <p class="section-label">GET IN TOUCH</p>
@@ -656,22 +656,29 @@
 
                     <div class="contact-item">
                         <h4>Email</h4>
-                        <a href="mailto:YOUR-EMAIL@example.com">
-                            YOUR-EMAIL@example.com
+                        <a href="mailto:roy.trina2013@gmail.com">
+                            roy.trina2013@gmail.com
                         </a>
                     </div>
 
                     <div class="contact-item">
                         <h4>LinkedIn</h4>
                         <a href="https://www.linkedin.com/in/trinaroy/"
-                           target="_blank">
+                           rel="noopener noreferrer" target="_blank">
                             linkedin.com/in/trinaroy
                         </a>
                     </div>
 
                     <div class="contact-item">
-                        <h4>GitHub / GitLab</h4>
-                        <a href="#" target="_blank">
+                        <h4>GitHub</h4>
+                        <a href="https://github.com/RoyTrina" rel="noopener noreferrer" target="_blank">
+                            View my repositories
+                        </a>
+                    </div>
+
+                    <div class="contact-item">
+                        <h4>GitLab</h4>
+                        <a href="https://gitlab.com/RoyTrina" rel="noopener noreferrer" target="_blank">
                             View my repositories
                         </a>
                     </div>
@@ -683,27 +690,27 @@
 
                 <h3>Send Me a Message</h3>
 
-                <form class="contact-form">
+                <form class="contact-form" action="https://formspree.io/f/mnpdobdw" method="post">
 
                     <div class="form-group">
                         <label for="name">Name</label>
                         <input
-                                type="text"
                                 id="name"
                                 name="name"
                                 placeholder="Your name"
                                 required
+                                type="text"
                         >
                     </div>
 
                     <div class="form-group">
                         <label for="email">Email</label>
                         <input
-                                type="email"
                                 id="email"
                                 name="email"
                                 placeholder="your@email.com"
                                 required
+                                type="email"
                         >
                     </div>
 
@@ -712,19 +719,18 @@
                         <textarea
                                 id="message"
                                 name="message"
-                                rows="6"
                                 placeholder="Your message..."
                                 required
+                                rows="6"
                         ></textarea>
                     </div>
 
-                    <button type="submit" class="btn primary-btn">
+                    <button class="btn primary-btn" type="submit">
                         Send Message
                     </button>
                 </form>
-
+                <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
             </div>
-
         </div>
     </div>
 </section>
@@ -761,7 +767,7 @@
 
     </div>
 </footer>
-<button id="back-to-top" aria-label="Back To Top">↑</button>
+<button aria-label="Back To Top" id="back-to-top">↑</button>
 <script src="js/script.js"></script>
 </body>
 </html>

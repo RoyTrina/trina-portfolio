@@ -766,8 +766,6 @@ body {
     Project Filters
    =================================================================== */
 
-/* Project Filters */
-
 .project-filters {
     display: flex;
     flex-wrap: wrap;
@@ -796,4 +794,13 @@ body {
     background-color: #1e3a8a;
     color: #ffffff;
     border-color: #1e3a8a;
+}
+
+/* Contact form status messages */
+
+.form-status {
+    margin-top: 15px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.5;
 }

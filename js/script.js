@@ -65,3 +65,38 @@ filterButtons.forEach(button => {
         });
     });
 });
+
+// Contact form success message
+const contactForm = document.querySelector(".contact-form");
+const formStatus = document.querySelector("#form-status");
+
+if (contactForm && formStatus) {
+    contactForm.addEventListener("submit", async function (event) {
+        event.preventDefault();
+
+        formStatus.textContent = "Sending your message...";
+        formStatus.className = "form-status";
+
+        try {
+            const response = await fetch(contactForm.action, {
+                method: "POST",
+                body: new FormData(contactForm),
+                headers: {
+                    Accept: "application/json"
+                }
+            });
+
+            if (response.ok) {
+                formStatus.textContent = "Thank you! Your message has been sent successfully.";
+                formStatus.classList.add("success");
+                contactForm.reset();
+            } else {
+                formStatus.textContent = "Sorry, something went wrong. Please try again.";
+                formStatus.classList.add("error");
+            }
+        } catch (error) {
+            formStatus.textContent = "Sorry, something went wrong. Please try again.";
+            formStatus.classList.add("error");
+        }
+    })
+}
